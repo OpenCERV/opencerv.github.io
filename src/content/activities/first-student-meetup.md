@@ -4,8 +4,8 @@ date: 2026-11-30
 type: meetup
 location: Room UG-101, CityUHK Inter-Continental Plaza
 summary: >-
-  We introduced OpenCERV, got to know students over refreshments and heard
-  what they wanted from the community. We closed with a brief introduction to CALAS.
+  We introduced OpenCERV and held an open discussion with students about their
+  interests and ideas for the community. We closed with a brief introduction to CALAS.
 cover: ./photos/first-meetup-group.jpg
 coverAlt: Students gathered around the CityUHK lectern with a remote participant on the screens behind them.
 coverCaption: Our first student meetup at City University of Hong Kong, 30 November 2026.
@@ -25,11 +25,10 @@ working on a project.
 
 ![A presenter at the lectern speaks to students seated in the CityUHK classroom.](./photos/first-meetup-session.jpg)
 
-## Getting to know each other
+## Discussion with students
 
-Over refreshments, students had time to meet one another and chat with the
-OpenCERV team. We wanted to hear what brought them to the meetup, what they
-were curious about and what they hoped we could do together.
+We asked students what brought them to the meetup, which topics they wanted
+to explore and what they hoped to do together through OpenCERV.
 
 Students shared ideas for future meetups, and we invited anyone interested
 in organising an event to help plan the next one. Thank you to everyone who
