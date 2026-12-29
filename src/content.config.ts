@@ -5,6 +5,7 @@ import { z } from 'astro/zod';
 export const ACTIVITY_TYPES = [
   'risc-v-day',
   'campus-tour',
+  'meetup',
   'workshop',
   'tutorial',
   'seminar',

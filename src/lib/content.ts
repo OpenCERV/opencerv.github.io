@@ -15,6 +15,7 @@ export const ACTIVITY_TYPE_META: Record<
 > = {
   'risc-v-day': { label: 'RISC-V Day', icon: 'pulse' },
   'campus-tour': { label: 'Campus Tour', icon: 'building' },
+  meetup: { label: 'Meetup', icon: 'users' },
   workshop: { label: 'Workshop', icon: 'terminal' },
   tutorial: { label: 'Tutorial', icon: 'book-open' },
   seminar: { label: 'Seminar', icon: 'presentation' },
