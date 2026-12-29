@@ -4,11 +4,12 @@ date: 2026-11-30
 type: meetup
 location: Room UG-101, CityUHK Inter-Continental Plaza
 summary: >-
-  We introduced OpenCERV, held an open discussion with students about their
-  interests and ideas for the community, and introduced the CALAS team.
+  The first OpenCERV student meetup at CityUHK introduced the community and its
+  objectives. Students discussed their interests and ideas for future activities
+  before a brief introduction to the CALAS research team.
 cover: ./photos/first-meetup-group.jpg
 coverAlt: Students gathered around the CityUHK lectern with a remote participant on the screens behind them.
-coverCaption: Our first student meetup at City University of Hong Kong, 30 November 2026.
+coverCaption: Participants at the first OpenCERV student meetup at City University of Hong Kong, 30 November 2026.
 featured: true
 tags:
   - OpenCERV
@@ -16,26 +17,27 @@ tags:
   - CALAS
 ---
 
-## Welcome to OpenCERV
+## Introducing OpenCERV
 
-We opened our first student meetup by introducing OpenCERV, the CityUHK-EE
-RISC-V Open Community. We talked about why we started the community and how
-students could get involved, whether they were new to RISC-V or already
-working on a project.
+The **CityUHK-EE RISC-V Open Community (OpenCERV)** held its first student
+meetup on **30 November 2026** at **CityUHK Inter-Continental Plaza**.
+The opening session outlined OpenCERV’s objectives and the opportunities
+for students to learn about RISC-V through workshops and contribute to
+open-source projects.
 
 ![A presenter at the lectern speaks to students seated in the CityUHK classroom.](./photos/first-meetup-session.jpg)
 
-## Discussion with students
+## Student perspectives and future activities
 
-We asked students what brought them to the meetup, which topics they wanted
-to explore and what they hoped to do together through OpenCERV.
+An open discussion gave students an opportunity to meet one another and
+share their interests with the OpenCERV team. Participants discussed what
+they hoped to learn through the community and suggested topics for future
+meetups. The team also invited students to take part in organising upcoming
+activities.
 
-Students shared ideas for future meetups, and we invited anyone interested
-in organising an event to help plan the next one. Thank you to everyone who
-came along and shared your thoughts with us.
+## The CALAS research team
 
-## Meeting CALAS
-
-We closed by introducing the CityUHK Architecture Laboratory for Arithmetic
-and Security (CALAS), the research team behind OpenCERV. We gave students a
-brief look at the team’s work on RISC-V processors, hardware security and AI.
+The meetup concluded with a brief introduction to the team at the
+**CityUHK Architecture Laboratory for Arithmetic and Security (CALAS)**
+and its research on RISC-V processors, cryptographic hardware and AI
+hardware design.
